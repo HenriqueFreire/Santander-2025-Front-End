@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seletores CSS</title>
+    <style>
+        /* Universal */
+        * {
+            font-family: sans-serif;
+        }
+        /* Tag */
+        h1 {
+            background: #0d4f5c;
+            color: #ffffff;
+            padding: 8px 12px;
+        }
+        /* ID */
+        #texto-boas-vindas {
+            background: #e0f2f1;
+            padding: 8px 12px;
+        }
+        /* Classes */
+        .destaque {
+            color: #c62828;
+        }
+        .maiusculo {
+            text-transform: uppercase;
+        }
+        /* Atributos */
+        a[title="Netflix"] { color: #e50914; }
+        a[title="Spotify"] { color: #1b5e20; }
+        a[href^="https://"] { font-weight: bold; }
+        a[href$="/login"] { background: #fff9c4; padding: 2px 4px; }
+        a[title~="Streaming"] { border-bottom: 2px dashed #1565c0; }
+    </style>
+</head>
+<body>
+    <h1>Seletores CSS</h1>
+    <p id="texto-boas-vindas">Parágrafo estilizado por <strong>#id</strong>.</p>
+    <ul>
+        <li class="destaque maiusculo">Seletor por tag (classe dupla)</li>
+        <li class="destaque">Seletor por classe</li>
+        <li>Item comum</li>
+    </ul>
+
+    <h2>Seletores de Atributo</h2>
+    <ul>
+        <li><a title="Netflix" href="http://netflix.com/login">Netflix (http + /login)</a></li>
+        <li><a title="Streaming Prime" href="https://primevideo.com">Prime Video (https + palavra Streaming)</a></li>
+        <li><a title="Spotify" href="https://spotify.com">Spotify (https)</a></li>
+    </ul>
+</body>
+</html>

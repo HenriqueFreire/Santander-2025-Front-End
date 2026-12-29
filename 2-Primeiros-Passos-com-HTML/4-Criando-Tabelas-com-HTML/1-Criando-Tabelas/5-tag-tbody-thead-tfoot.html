@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tag tbody, thead e tfoot</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 320px;
+        }
+        caption {
+            font-weight: bold;
+            margin-bottom: 6px;
+        }
+        th, td {
+            border: 1px solid #999;
+            padding: 6px 10px;
+        }
+        thead th {
+            background-color: #222;
+            color: #fff;
+        }
+        tfoot td {
+            background-color: #e6e6e6;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>Tag tbody, thead e tfoot</h1>
+
+    <table>
+        <caption>Tabela de idades de alunos</caption>
+        <thead>
+            <tr>
+                <th>Nome</th>
+                <th>Idade</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Diogo</td>
+                <td>37</td>
+            </tr>
+            <tr>
+                <td>Maria</td>
+                <td>34</td>
+            </tr>
+            <tr>
+                <td>João</td>
+                <td>32</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td>Total de alunos</td>
+                <td>3</td>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Textos em CSS</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; max-width: 560px; line-height: 1.6; }
+        .upper { text-transform: uppercase; letter-spacing: 2px; color: #0d4f5c; }
+        .indent { text-indent: 32px; text-align: justify; }
+        .ellipsis {
+            width: 260px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            border: 1px solid #cfd8dc;
+            padding: 6px 10px;
+        }
+        .vertical {
+            writing-mode: vertical-rl;
+            border-left: 3px solid #1565c0;
+            padding-left: 8px;
+            margin-top: 12px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Textos em CSS</h1>
+    <p class="upper">uppercase com letter-spacing</p>
+    <p class="indent">Este parágrafo demonstra <code>text-indent</code> e <code>text-align: justify</code> para facilitar a leitura de blocos mais longos.</p>
+    <p class="ellipsis" title="Texto muito longo que será cortado com reticências">Texto muito longo que será cortado com reticências.</p>
+    <p class="vertical">vertical-rl</p>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo de Acessibilidade (ARIA)</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; }
+        #menu-list[hidden] { display: none; }
+        ul { list-style: none; padding: 0; margin-top: 10px; }
+        li { margin: 6px 0; }
+    </style>
+</head>
+<body>
+    <h1>Exemplo de Acessibilidade</h1>
+
+    <img
+        src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='90'%3E%3Crect width='420' height='90' rx='10' fill='%230d4f5c'/%3E%3Ctext x='210' y='52' font-size='16' font-family='sans-serif' text-anchor='middle' fill='white'%3ESó quem corre atrás alcança o sucesso%3C/text%3E%3C/svg%3E"
+        alt="Só quem corre atrás dos seus objetivos é capaz de atingir o sucesso"
+        width="420"
+    >
+
+    <hr>
+
+    <button id="menu-btn" type="button" aria-expanded="false" aria-controls="menu-list">
+        Menu
+    </button>
+
+    <nav aria-label="Menu principal">
+        <ul id="menu-list" hidden aria-hidden="true">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#profile">Profile</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <script>
+        const btn = document.getElementById('menu-btn');
+        const list = document.getElementById('menu-list');
+
+        btn.addEventListener('click', () => {
+            const expanded = btn.getAttribute('aria-expanded') === 'true';
+            const next = !expanded;
+            btn.setAttribute('aria-expanded', String(next));
+            list.hidden = !next;
+            list.setAttribute('aria-hidden', String(!next));
+        });
+    </script>
+</body>
+</html>

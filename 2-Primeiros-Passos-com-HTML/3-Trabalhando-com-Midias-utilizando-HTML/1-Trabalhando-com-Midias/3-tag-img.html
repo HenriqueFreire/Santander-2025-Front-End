@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tag img e Acessibilidade</title>
+</head>
+<body>
+    <h1>Tag img e Acessibilidade</h1>
+
+    <h2>Imagem via &lt;img&gt; (com alt e title)</h2>
+    <img
+        src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='100'%3E%3Crect width='200' height='100' rx='12' fill='%231e88e5'/%3E%3Ctext x='100' y='56' font-size='20' font-family='sans-serif' text-anchor='middle' fill='white'%3EExemplo IMG%3C/text%3E%3C/svg%3E"
+        width="200"
+        title="Passe o mouse para ver o title"
+        alt="Retângulo azul arredondado escrito Exemplo IMG"
+    >
+
+    <h2>SVG inline (vetorial, sem requisição extra)</h2>
+    <svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" aria-label="Círculo verde com check">
+        <circle cx="60" cy="60" r="52" fill="#2e7d32"/>
+        <path d="M36 62 L52 78 L86 44" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+</body>
+</html>

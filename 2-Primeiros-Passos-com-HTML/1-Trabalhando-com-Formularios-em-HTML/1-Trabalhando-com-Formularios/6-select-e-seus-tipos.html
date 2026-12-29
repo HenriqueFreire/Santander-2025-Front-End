@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select e Seus Tipos</title>
+</head>
+<body>
+    <h1>Select e Seus Tipos</h1>
+
+    <form action="#" method="get">
+        <label>Nome: <input type="text" name="name"></label><br>
+
+        <label>Cargo:
+            <select name="role">
+                <option value="">Selecione o cargo</option>
+                <option value="administrativo">Administrativo</option>
+                <option value="gerente" selected>Gerente</option>
+                <option value="diretor">Diretor</option>
+                <option value="presidente">Presidente</option>
+            </select>
+        </label><br>
+
+        <label>Áreas (múltipla seleção — Ctrl/Shift):<br>
+            <select name="areas[]" multiple size="4">
+                <option value="ti">TI</option>
+                <option value="rh">RH</option>
+                <option value="financeiro">Financeiro</option>
+                <option value="marketing">Marketing</option>
+            </select>
+        </label><br>
+
+        <label>Assunto: <input type="text" name="subject"></label><br><br>
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+</html>

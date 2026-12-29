@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Figure, Figcaption e Picture</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; }
+        figure {
+            border: 1px solid #cfd8dc;
+            padding: 12px;
+            display: inline-block;
+            margin: 12px 0;
+        }
+        figcaption {
+            font-size: 13px;
+            color: #455a64;
+            margin-top: 6px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Figure, Figcaption e Picture</h1>
+
+    <h2>&lt;figure&gt; + &lt;figcaption&gt;</h2>
+    <figure>
+        <img
+            src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='160'%3E%3Crect width='320' height='160' fill='%230d4f5c'/%3E%3Ctext x='160' y='86' font-size='20' font-family='sans-serif' text-anchor='middle' fill='white'%3EImagem Ilustrativa%3C/text%3E%3C/svg%3E"
+            alt="Retângulo verde-azulado com o texto Imagem Ilustrativa"
+            width="320"
+        >
+        <figcaption>Figura 1 — Legenda semanticamente vinculada à imagem.</figcaption>
+    </figure>
+
+    <h2>&lt;picture&gt; (redimensione a janela em 600px)</h2>
+    <picture>
+        <source
+            media="(min-width: 600px)"
+            srcset="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='140'%3E%3Crect width='520' height='140' fill='%231565c0'/%3E%3Ctext x='260' y='78' font-size='22' font-family='sans-serif' text-anchor='middle' fill='white'%3EVersão Desktop (&gt;= 600px)%3C/text%3E%3C/svg%3E"
+        >
+        <img
+            src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='140'%3E%3Crect width='320' height='140' fill='%232e7d32'/%3E%3Ctext x='160' y='78' font-size='18' font-family='sans-serif' text-anchor='middle' fill='white'%3EVersão Mobile (&lt; 600px)%3C/text%3E%3C/svg%3E"
+            alt="Banner responsivo que muda conforme a largura da tela"
+        >
+    </picture>
+</body>
+</html>

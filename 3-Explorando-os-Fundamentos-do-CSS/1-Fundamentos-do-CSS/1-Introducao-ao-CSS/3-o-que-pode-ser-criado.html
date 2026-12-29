@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O que Pode Ser Criado com CSS</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            padding: 20px;
+            counter-reset: secao;
+        }
+        h2::before {
+            counter-increment: secao;
+            content: "Seção " counter(secao) " — ";
+            color: #0d4f5c;
+        }
+        .filtros {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+        .card {
+            text-align: center;
+            font-size: 13px;
+        }
+        .box {
+            width: 110px;
+            height: 70px;
+            border-radius: 8px;
+            background: linear-gradient(135deg, #0d4f5c, #26a69a, #ff9800);
+        }
+        .blur { filter: blur(3px); }
+        .grayscale { filter: grayscale(100%); }
+        .sepia { filter: sepia(100%); }
+        .invert { filter: invert(100%); }
+        .hue { filter: hue-rotate(120deg); }
+    </style>
+</head>
+<body>
+    <h1>O que Pode Ser Criado com CSS</h1>
+
+    <h2>Contadores automáticos (sem JS)</h2>
+    <p>Os títulos <code>&lt;h2&gt;</code> abaixo são numerados automaticamente com <code>counter-reset</code> e <code>counter-increment</code>.</p>
+
+    <h2>Filtros CSS</h2>
+    <div class="filtros">
+        <div class="card"><div class="box"></div>Normal</div>
+        <div class="card"><div class="box blur"></div>blur(3px)</div>
+        <div class="card"><div class="box grayscale"></div>grayscale</div>
+        <div class="card"><div class="box sepia"></div>sepia</div>
+        <div class="card"><div class="box invert"></div>invert</div>
+        <div class="card"><div class="box hue"></div>hue-rotate</div>
+    </div>
+
+    <h2>Mais uma seção</h2>
+    <p>Remova ou adicione um <code>&lt;h2&gt;</code> e a numeração se ajusta sozinha.</p>
+</body>
+</html>

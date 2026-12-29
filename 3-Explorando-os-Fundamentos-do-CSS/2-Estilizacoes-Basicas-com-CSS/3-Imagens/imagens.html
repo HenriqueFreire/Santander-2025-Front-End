@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>object-fit e object-position</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; }
+        .grid { display: flex; flex-wrap: wrap; gap: 16px; }
+        figure { margin: 0; text-align: center; }
+        img {
+            width: 180px; height: 140px; border: 2px solid #0d4f5c; background: #eceff1;
+        }
+        .fill { object-fit: fill; }
+        .contain { object-fit: contain; }
+        .cover { object-fit: cover; object-position: left center; }
+        .none { object-fit: none; }
+    </style>
+</head>
+<body>
+    <h1>object-fit e object-position</h1>
+    <div class="grid">
+        <figure>
+            <img class="fill" src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='120'%3E%3Crect width='320' height='120' fill='%230d4f5c'/%3E%3Ccircle cx='80' cy='60' r='40' fill='%23ff9800'/%3E%3Ctext x='210' y='68' font-size='22' font-family='sans-serif' text-anchor='middle' fill='white'%3E320x120%3C/text%3E%3C/svg%3E" alt="Imagem horizontal 320 por 120">
+            <figcaption>fill</figcaption>
+        </figure>
+        <figure>
+            <img class="contain" src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='120'%3E%3Crect width='320' height='120' fill='%230d4f5c'/%3E%3Ccircle cx='80' cy='60' r='40' fill='%23ff9800'/%3E%3Ctext x='210' y='68' font-size='22' font-family='sans-serif' text-anchor='middle' fill='white'%3E320x120%3C/text%3E%3C/svg%3E" alt="Imagem horizontal 320 por 120">
+            <figcaption>contain</figcaption>
+        </figure>
+        <figure>
+            <img class="cover" src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='120'%3E%3Crect width='320' height='120' fill='%230d4f5c'/%3E%3Ccircle cx='80' cy='60' r='40' fill='%23ff9800'/%3E%3Ctext x='210' y='68' font-size='22' font-family='sans-serif' text-anchor='middle' fill='white'%3E320x120%3C/text%3E%3C/svg%3E" alt="Imagem horizontal 320 por 120">
+            <figcaption>cover + left center</figcaption>
+        </figure>
+        <figure>
+            <img class="none" src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='120'%3E%3Crect width='320' height='120' fill='%230d4f5c'/%3E%3Ccircle cx='80' cy='60' r='40' fill='%23ff9800'/%3E%3Ctext x='210' y='68' font-size='22' font-family='sans-serif' text-anchor='middle' fill='white'%3E320x120%3C/text%3E%3C/svg%3E" alt="Imagem horizontal 320 por 120">
+            <figcaption>none</figcaption>
+        </figure>
+    </div>
+</body>
+</html>

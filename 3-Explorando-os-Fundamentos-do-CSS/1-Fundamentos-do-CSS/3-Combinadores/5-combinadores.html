@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Combinadores CSS</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; }
+        /* Agrupamento */
+        h1, h2 { color: #0d4f5c; }
+        /* Composto */
+        p.destaque { font-weight: bold; }
+        /* Descendente */
+        .caixa p { padding: 4px 8px; margin: 4px 0; }
+        /* Filho direto */
+        .caixa > p { background: #e0f2f1; }
+        /* Irmão adjacente */
+        .caixa + p { color: tomato; }
+        /* Irmão em geral */
+        .caixa ~ p { border-left: 3px solid #1565c0; padding-left: 8px; }
+    </style>
+</head>
+<body>
+    <h1>Combinadores CSS</h1>
+
+    <div class="caixa">
+        <p class="destaque">Filho direto 1 (descendente + filho + p.destaque)</p>
+        <span>
+            <p>Neto dentro de &lt;span&gt; (apenas descendente)</p>
+        </span>
+        <p>Filho direto 2</p>
+    </div>
+
+    <p>Irmão adjacente (primeiro &lt;p&gt; após .caixa)</p>
+    <p>Irmão em geral (segundo &lt;p&gt; após .caixa)</p>
+</body>
+</html>

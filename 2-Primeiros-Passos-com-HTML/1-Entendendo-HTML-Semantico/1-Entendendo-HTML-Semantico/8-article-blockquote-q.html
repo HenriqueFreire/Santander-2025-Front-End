@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Article, Blockquote e Q</title>
+    <style>
+        body { font-family: sans-serif; line-height: 1.6; padding: 20px; }
+        article time { font-style: italic; color: #555; }
+        blockquote {
+            background-color: #f5f5f5;
+            padding: 12px 16px;
+            margin-left: 0;
+            border-left: 5px solid royalblue;
+        }
+        article q { font-style: italic; }
+    </style>
+</head>
+<body>
+    <main>
+        <article>
+            <h1>Descoberta de vida em outro planeta</h1>
+            <p>Artigo publicado em <time datetime="2026-12-26T19:00">26/12/2026 às 19:00</time></p>
+
+            <p>
+                Segundo estudantes da DIO,
+                <q cite="https://dio.me">este é um ótimo curso para aprender HTML semântico</q>.
+            </p>
+
+            <blockquote cite="https://pt.wikipedia.org">
+                <p>
+                    Citações em bloco destacam trechos maiores e podem conter vários parágrafos,
+                    mantendo a referência semântica da fonte no atributo <code>cite</code>.
+                </p>
+            </blockquote>
+
+            <article>
+                <h2>Pergunta relacionada</h2>
+                <p>Qual a diferença entre <code>&lt;blockquote&gt;</code> e <code>&lt;q&gt;</code>?</p>
+            </article>
+        </article>
+    </main>
+</body>
+</html>

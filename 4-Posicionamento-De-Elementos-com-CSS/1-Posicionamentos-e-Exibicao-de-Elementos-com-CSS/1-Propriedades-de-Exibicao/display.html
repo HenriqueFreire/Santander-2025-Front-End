@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Propriedades de Exibição (display)</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; line-height: 1.6; }
+        .block { display: block; background: #e0f2f1; padding: 8px; margin-bottom: 8px; border: 1px solid #0d4f5c; }
+        .inline { display: inline; background: #fff3e0; padding: 4px; border: 1px solid #e65100; }
+        .inline-block {
+            display: inline-block; width: 140px; height: 60px;
+            background: #e3f2fd; border: 1px solid #1565c0;
+            text-align: center; vertical-align: middle; line-height: 60px;
+            margin-right: 8px;
+        }
+        .hidden-vis { visibility: hidden; background: #ffcdd2; padding: 6px; }
+        .hidden-disp { display: none; background: #ffcdd2; padding: 6px; }
+        .ref { background: #eceff1; padding: 6px; margin-top: 4px; }
+    </style>
+</head>
+<body>
+    <h1>display e visibility</h1>
+
+    <div class="block">display: block (ocupa a linha toda)</div>
+    <p>Texto com <span class="inline">display: inline</span> no meio da frase.</p>
+    <div>
+        <div class="inline-block">inline-block 1</div>
+        <div class="inline-block">inline-block 2</div>
+    </div>
+
+    <h2>display: none vs visibility: hidden</h2>
+    <div class="hidden-vis">Estou com visibility: hidden (ainda ocupo espaço)</div>
+    <div class="hidden-disp">Estou com display: none (não ocupo espaço)</div>
+    <div class="ref">Elemento de referência abaixo.</div>
+</body>
+</html>

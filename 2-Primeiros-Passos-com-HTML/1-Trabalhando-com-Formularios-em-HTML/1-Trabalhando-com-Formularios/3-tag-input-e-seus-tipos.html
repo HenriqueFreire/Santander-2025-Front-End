@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tag Input e Seus Tipos</title>
+</head>
+<body>
+    <h1>Tag Input e Seus Tipos</h1>
+
+    <form action="#" method="get">
+        <label>Text: <input type="text" name="texto"></label><br>
+        <label>Number: <input type="number" name="numero" min="0" max="99" step="5"></label><br>
+        <label>Range: <input type="range" name="volume" min="0" max="100" value="90"></label><br>
+        <label>Color: <input type="color" name="cor"></label><br>
+        <label>E-mail: <input type="email" name="email"></label><br>
+        <label>URL: <input type="url" name="site"></label><br>
+        <label>Date: <input type="date" name="data"></label><br>
+        <label>Week: <input type="week" name="semana"></label><br>
+        <label>Month: <input type="month" name="mes"></label><br>
+
+        <label>Checkbox:
+            <input type="checkbox" name="opcao1" value="a"> A
+            <input type="checkbox" name="opcao2" value="b"> B
+        </label><br>
+
+        <label>Radio:
+            <input type="radio" name="aceita" value="sim"> Sim
+            <input type="radio" name="aceita" value="nao"> Não
+        </label><br>
+
+        <input type="hidden" name="token" value="valor-oculto">
+
+        <label>File (múltiplos): <input type="file" name="arquivos" multiple></label><br>
+        <label>Search: <input type="search" name="busca"></label><br>
+
+        <input type="button" value="Input Button">
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+</html>

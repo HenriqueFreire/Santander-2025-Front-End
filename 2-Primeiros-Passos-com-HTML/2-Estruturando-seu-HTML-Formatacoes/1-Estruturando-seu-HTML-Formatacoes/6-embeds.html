@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Embeds vs Video</title>
+</head>
+<body>
+    <h1>Embeds vs Video</h1>
+
+    <p>Substitua <code>trailer.mp4</code> por um arquivo de vídeo local para testar:</p>
+
+    <h2>Legado: &lt;embed&gt;</h2>
+    <embed src="trailer.mp4" width="400" height="250">
+
+    <h2>Moderno/Semântico: &lt;video&gt;</h2>
+    <video controls width="400" height="250">
+        <source src="trailer.mp4" type="video/mp4">
+        Seu navegador não suporta a tag de vídeo.
+    </video>
+
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+</body>
+</html>

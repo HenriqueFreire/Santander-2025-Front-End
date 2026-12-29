@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unidades de Medida em CSS</title>
+    <style>
+        html { font-size: 16px; }
+        body { font-family: sans-serif; padding: 20px; margin: 0; }
+        .pai { font-size: 20px; border: 2px solid #0d4f5c; padding: 12px; margin-bottom: 16px; }
+        .em { font-size: 1.5em; background: #e0f2f1; padding: 4px 8px; }
+        .rem { font-size: 1.5rem; background: #e3f2fd; padding: 4px 8px; }
+        .calc {
+            width: calc(100% - 40px);
+            background: #fff3e0;
+            border: 1px solid #e65100;
+            padding: 10px;
+            margin-bottom: 12px;
+        }
+        .leitura { max-width: 60ch; line-height: 1.6; }
+        .viewport {
+            width: 50vw;
+            background: #0d4f5c;
+            color: #fff;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Unidades de Medida em CSS</h1>
+
+    <div class="pai">
+        Pai com <code>font-size: 20px</code>
+        <p class="em">1.5em = 30px (relativo ao pai)</p>
+        <p class="rem">1.5rem = 24px (relativo ao &lt;html&gt; = 16px)</p>
+    </div>
+
+    <div class="calc">Largura: <code>calc(100% - 40px)</code></div>
+    <div class="viewport">Largura: <code>50vw</code></div>
+
+    <p class="leitura">
+        Este parágrafo usa <code>max-width: 60ch</code> para manter o comprimento da linha
+        confortável para leitura em qualquer tamanho de tela.
+    </p>
+</body>
+</html>

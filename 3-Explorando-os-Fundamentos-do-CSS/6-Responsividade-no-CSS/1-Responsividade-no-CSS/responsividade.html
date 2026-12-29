@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsividade no CSS — Exemplo Prático</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+      line-height: 1.6;
+      padding: 16px;
+    }
+
+    /* Base Mobile First */
+    .wrapper {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: grid;
+      gap: 24px;
+    }
+
+    header h1 {
+      font-size: clamp(1.6rem, 4vw, 2.6rem);
+      line-height: 1.2;
+      margin-bottom: 8px;
+    }
+
+    header p {
+      color: #cbd5e1;
+      font-size: clamp(0.95rem, 1.8vw, 1.1rem);
+    }
+
+    /* Badge de breakpoint atual (apenas didático) */
+    .bp-badge {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #2563eb;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    .bp-badge::after {
+      content: "Mobile (< 600px)";
+    }
+
+    /* Grade fluida sem media queries */
+    .fluid-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 10px;
+      padding: 16px;
+    }
+
+    .card-banner {
+      aspect-ratio: 16 / 9;
+      border-radius: 8px;
+      margin-bottom: 12px;
+      background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+    }
+
+    /* Layout Mobile First com min-width */
+    .columns-demo {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    .columns-demo > div {
+      background: #1e293b;
+      border-left: 4px solid #14b8a6;
+      border-radius: 8px;
+      padding: 16px;
+    }
+
+    /* Tablet pequeno */
+    @media (min-width: 600px) {
+      body {
+        padding: 24px;
+      }
+
+      .bp-badge {
+        background: #7c3aed;
+      }
+
+      .bp-badge::after {
+        content: "Tablet (>= 600px)";
+      }
+
+      .columns-demo {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    /* Desktop */
+    @media (min-width: 1024px) {
+      body {
+        padding: 36px;
+      }
+
+      .bp-badge {
+        background: #0d9488;
+      }
+
+      .bp-badge::after {
+        content: "Desktop (>= 1024px)";
+      }
+
+      .columns-demo {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <header>
+      <h1>Responsividade no CSS</h1>
+      <p>Redimensione a janela do navegador para observar <code>clamp()</code>, grid fluido e breakpoints Mobile First.</p>
+      <span class="bp-badge">Faixa atual: </span>
+    </header>
+
+    <section>
+      <h2 style="margin-bottom: 12px;">1. Grid fluido (sem Media Queries)</h2>
+      <div class="fluid-grid">
+        <article class="card">
+          <div class="card-banner">16:9</div>
+          <h3>Card 1</h3>
+          <p>Usando <code>repeat(auto-fit, minmax(220px, 1fr))</code>.</p>
+        </article>
+        <article class="card">
+          <div class="card-banner">16:9</div>
+          <h3>Card 2</h3>
+          <p>Quebra de linha automática conforme o espaço livre.</p>
+        </article>
+        <article class="card">
+          <div class="card-banner">16:9</div>
+          <h3>Card 3</h3>
+          <p>Imagens e banners mantêm proporção com <code>aspect-ratio</code>.</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2 style="margin-bottom: 12px;">2. Seção Mobile First com <code>min-width</code></h2>
+      <div class="columns-demo">
+        <div><strong>1 coluna</strong> no mobile (&lt; 600px).</div>
+        <div><strong>2 colunas</strong> a partir de 600px.</div>
+        <div><strong>3 colunas</strong> a partir de 1024px.</div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tag td e th</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 300px;
+        }
+        th, td {
+            border: 1px solid #999;
+            padding: 6px 10px;
+        }
+        th {
+            background-color: #222;
+            color: #fff;
+        }
+        tr:nth-child(even) td {
+            background-color: #f1f1f1;
+        }
+    </style>
+</head>
+<body>
+    <h1>Tag td e th</h1>
+
+    <table summary="Tabela de idades de alunos">
+        <tr>
+            <th title="Nome completo">Nome</th>
+            <th>Idade</th>
+        </tr>
+        <tr>
+            <td>Diogo</td>
+            <td>37</td>
+        </tr>
+        <tr>
+            <td>Maria</td>
+            <td>34</td>
+        </tr>
+        <tr>
+            <td>João</td>
+            <td>32</td>
+        </tr>
+    </table>
+</body>
+</html>

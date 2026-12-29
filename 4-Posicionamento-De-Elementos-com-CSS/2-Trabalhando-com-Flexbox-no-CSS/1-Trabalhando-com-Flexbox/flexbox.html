@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox na Prática</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; }
+        .container {
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            min-height: 160px;
+            padding: 16px;
+            border: 2px solid #0d4f5c;
+            background: #f4f9fa;
+            margin-bottom: 20px;
+        }
+        .item {
+            background: #0d4f5c;
+            color: #fff;
+            padding: 16px 20px;
+            border-radius: 8px;
+            text-align: center;
+            flex: 1 1 120px;
+        }
+        .destaque {
+            background: #e65100;
+            order: -1;
+            flex: 2 1 160px;
+            align-self: flex-start;
+        }
+        .fixo {
+            background: #1565c0;
+            flex: 0 0 110px;
+            align-self: flex-end;
+        }
+    </style>
+</head>
+<body>
+    <h1>Flexbox na Prática</h1>
+    <div class="container">
+        <div class="item">Item 1 (flex: 1)</div>
+        <div class="item destaque">Item 2 (order: -1, flex: 2, align-self: flex-start)</div>
+        <div class="item fixo">Item 3 (fixo 110px, flex-end)</div>
+        <div class="item">Item 4 (flex: 1)</div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aside, Section e Nav</title>
+    <style>
+        nav ul {
+            display: flex;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+        nav ul li a {
+            display: inline-block;
+            padding: 10px 15px;
+            color: #0d4f5c;
+            text-decoration: none;
+            border-radius: 10px 10px 0 0;
+        }
+        nav ul li a:hover {
+            color: #ffffff;
+            background-color: #0d4f5c;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav aria-label="Navegação principal">
+            <ul>
+                <li><a href="#secao-principal">Início</a></li>
+                <li><a href="#relacionados">Relacionados</a></li>
+                <li><a href="tel:+5511900000000">Telefone</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="secao-principal">
+            <h1>Conteúdo Principal</h1>
+            <p>Uma seção temática que faz parte logicamente da estrutura do documento.</p>
+        </section>
+
+        <aside id="relacionados">
+            <h2>Links Relacionados</h2>
+            <p>Conteúdo complementar ou tangencial ao tópico principal.</p>
+        </aside>
+    </main>
+</body>
+</html>
