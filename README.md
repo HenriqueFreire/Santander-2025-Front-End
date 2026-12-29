@@ -2,7 +2,7 @@
 
 Anotações, exercícios, desafios e projetos do bootcamp **Santander 2025 - Front-End** da [DIO](https://web.dio.me/track/santander-2025-front-end).
 
-## Estrutura do Bootcamp (55/55 concluídas — 100%)
+## Estrutura do Bootcamp (54/54 atividades — pesquisa de satisfação à parte)
 
 1. **Princípios de Desenvolvimento Web** (6/6)
 2. **Primeiros Passos com HTML** (8/8)
@@ -11,4 +11,4 @@ Anotações, exercícios, desafios e projetos do bootcamp **Santander 2025 - Fro
 5. **Lógica Aplicada com Javascript** (9/9)
 6. **Seus Primeiros Passos com JavaScript** (8/8)
 7. **Consumindo APIS com Javascript** (4/4)
-8. **Criando Páginas Web Dinâmicas e Interativas** (8/8)
+8. **Criando Páginas Web Dinâmicas e Interativas** (7/7)
