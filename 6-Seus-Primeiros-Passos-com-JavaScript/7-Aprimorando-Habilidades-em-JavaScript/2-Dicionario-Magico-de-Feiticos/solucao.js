@@ -5,7 +5,7 @@
 const feiticos = {
   Lumus: 'Cria uma luz na ponta da varinha',
   Expelliarmus: 'Desarma o oponente, fazendo com que ele solte o que estiver segurando',
-  'Expecto Patronum': 'Invoca um Patrono, uma manifestação magica que afasta Dementadores',
+  'Expecto Patronum': 'Invoca um Patrono, uma manifestacao magica que afasta Dementadores',
   'Wingardium Leviosa': 'Faz objetos levitarem',
   Alohomora: 'Destranca portas e objetos trancados',
 };

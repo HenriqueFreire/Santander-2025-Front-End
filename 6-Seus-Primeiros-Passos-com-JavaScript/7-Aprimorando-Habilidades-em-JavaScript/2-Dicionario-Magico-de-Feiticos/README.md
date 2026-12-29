@@ -25,4 +25,4 @@ Ou `Feitico nao encontrado`.
 | :--- | :--- |
 | `Avada` | `Feitico nao encontrado` |
 | `Lumus` | `Cria uma luz na ponta da varinha` |
-| `Expecto Patronum` | `Invoca um Patrono, uma manifestação magica que afasta Dementadores` |
+| `Expecto Patronum` | `Invoca um Patrono, uma manifestacao magica que afasta Dementadores` |
